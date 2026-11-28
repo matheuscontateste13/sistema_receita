@@ -37,17 +37,19 @@ nav a {
 
 main {
     width: 60%;
-    background-color: beige;
+    border: 1px solid var(--cor-secundaria);
     margin: 0 auto;
     border-radius: 1%;
     padding: 3px 20px;
-    padding-top: 0;
+    padding-top: 10px;
+    margin-top: 20px;
 }
 
 h1 {
     text-align: center;
-    color: var(--cor-principal);
-    padding-top: 30px;
+    background-color: var(--cor-secundaria);
+    color: #FFF;
+    padding: 5px 15px;
     text-shadow: 5px 5px 10px rgb(105, 105, 105);
 }
 
@@ -114,23 +116,29 @@ td {
     width: 90%;
 }
 
-/* #banner-fundo {
-    background-image: url('../img/bolo-cenoura.png');
-    height: 60vh;
-    display: block;
-    width: 100%;
-    background-size: cover ;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-} */
-
-
 
 
 
 #titulo {
-    background-image: url('../img/banner-bolo-cenoura.jfif');
+    
     height: 30vh;
     margin-bottom: 20px;
     background-repeat: no-repeat;
+    background-size: cover;
+
+    border-radius: 10px;
+
+
+    display: flex;
+
+    /* vertical */
+    align-items: center; 
+
+    /* horizontal */
+    justify-content: center;
+
+    background-attachment: fixed;
+
 }
+
+

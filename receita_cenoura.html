@@ -5,7 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Receita bolo de cenoura</title>
-    <link rel="stylesheet" href="assets/css/estilo.css">
+    <link rel="stylesheet" href="assets/css/bolo-cenoura.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.arrows.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.dots.css" />
+
 
 </head>
 
@@ -57,6 +62,14 @@
                 <img src="assets/img/bolo-cenoura.png" alt="Bolo de cenoura coberto com chocolate" width="200">
             </a>
 
+            <div class="f-carousel" id="myCarousel">
+                <div class="f-carousel__slide">1</div>
+                <div class="f-carousel__slide">2</div>
+                <div class="f-carousel__slide">3</div>
+                <div class="f-carousel__slide">4</div>
+                <div class="f-carousel__slide">5</div>
+            </div>
+
 
             <iframe width="560" height="315"
                 src="https://www.youtube.com/embed/ynKoindAg80?si=0UcNJXjvArZBRUiT&amp;start=60"
@@ -95,7 +108,7 @@
         </section>
 
         <p>Obrigado pela visita</p>
-
+        <!--  -->
     </main>
 
 
@@ -110,7 +123,17 @@
         <p>Direitos autorais 2026 &copy;</p>
     </footer>
 
-
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.arrows.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.dots.umd.js"></script>
+    <script>
+        Carousel(document.getElementById("myCarousel"), {
+            // Your custom options
+        }, {
+            Arrows,
+            Dots
+        }).init();
+    </script>
 
 
 </body>
